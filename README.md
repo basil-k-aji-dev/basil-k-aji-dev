@@ -29,7 +29,7 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
      Edits between these markers are overwritten. -->
 
 ![Merged](https://img.shields.io/badge/Merged-55-2ea043?style=for-the-badge&logo=github&logoColor=white)
-![In review](https://img.shields.io/badge/In%20review-80-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![In review](https://img.shields.io/badge/In%20review-87-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Repositories](https://img.shields.io/badge/Repositories-32-6e7681?style=for-the-badge&logo=github&logoColor=white)
 
 **Where I contribute most**
@@ -39,17 +39,17 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
 | # | Repository | Merged | In review | Total | |
 |--:|---|--:|--:|--:|---|
 | 1 | [openlit/openlit](https://github.com/openlit/openlit) | 14 | 14 | 28 | 🟩🟩🟩🟩🟩🟩🟦🟦🟦🟦🟦🟦 |
-| 2 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 8 | 5 | 13 | 🟩🟩🟩🟩🟩🟩🟩🟦🟦🟦🟦🟦 |
-| 3 | [pydantic/logfire](https://github.com/pydantic/logfire) | 10 | 2 | 12 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟦🟦 |
+| 2 | [pydantic/logfire](https://github.com/pydantic/logfire) | 10 | 5 | 15 | 🟩🟩🟩🟩🟩🟩🟩🟩🟦🟦🟦🟦 |
+| 3 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 8 | 5 | 13 | 🟩🟩🟩🟩🟩🟩🟩🟦🟦🟦🟦🟦 |
 | 4 | [traceloop/openllmetry-js](https://github.com/traceloop/openllmetry-js) | 0 | 10 | 10 | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 |
-| 5 | [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 0 | 8 | 8 | 🟦🟦🟦🟦🟦🟦🟦🟦 |
-| 6 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 1 | 6 | 7 | 🟩🟦🟦🟦🟦🟦🟦 |
-| 7 | [maximhq/bifrost](https://github.com/maximhq/bifrost) | 3 | 3 | 6 | 🟩🟩🟩🟦🟦🟦 |
-| 8 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 4 | 1 | 5 | 🟩🟩🟩🟩🟦 |
+| 5 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 4 | 5 | 9 | 🟩🟩🟩🟩🟦🟦🟦🟦🟦 |
+| 6 | [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 0 | 8 | 8 | 🟦🟦🟦🟦🟦🟦🟦🟦 |
+| 7 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 1 | 6 | 7 | 🟩🟦🟦🟦🟦🟦🟦 |
+| 8 | [maximhq/bifrost](https://github.com/maximhq/bifrost) | 3 | 3 | 6 | 🟩🟩🟩🟦🟦🟦 |
 | 9 | [braintrustdata/braintrust-sdk-javascript](https://github.com/braintrustdata/braintrust-sdk-javascript) | 0 | 5 | 5 | 🟦🟦🟦🟦🟦 |
 | 10 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 0 | 4 | 4 | 🟦🟦🟦🟦 |
 
-<sub>Auto-updated 2026-12-03 · GitHub search API · contributions to other people's repositories only (166 PRs in total including my own repos)</sub>
+<sub>Auto-updated 2026-12-04 · GitHub search API · contributions to other people's repositories only (173 PRs in total including my own repos)</sub>
 
 <!-- OSS-STATS:END -->
 
