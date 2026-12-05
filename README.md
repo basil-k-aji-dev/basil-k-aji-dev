@@ -49,7 +49,7 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
 | 9 | [braintrustdata/braintrust-sdk-javascript](https://github.com/braintrustdata/braintrust-sdk-javascript) | 0 | 5 | 5 | 🟦🟦🟦🟦🟦 |
 | 10 | [comet-ml/opik](https://github.com/comet-ml/opik) | 1 | 3 | 4 | 🟩🟦🟦🟦 |
 
-<sub>Auto-updated 2026-12-04 · GitHub search API · contributions to other people's repositories only (183 PRs in total including my own repos)</sub>
+<sub>Auto-updated 2026-12-05 · GitHub search API · contributions to other people's repositories only (183 PRs in total including my own repos)</sub>
 
 <!-- OSS-STATS:END -->
 
