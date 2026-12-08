@@ -29,8 +29,8 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
      Edits between these markers are overwritten. -->
 
 ![Merged](https://img.shields.io/badge/Merged-64-2ea043?style=for-the-badge&logo=github&logoColor=white)
-![In review](https://img.shields.io/badge/In%20review-84-1f6feb?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-34-6e7681?style=for-the-badge&logo=github&logoColor=white)
+![In review](https://img.shields.io/badge/In%20review-79-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-33-6e7681?style=for-the-badge&logo=github&logoColor=white)
 
 **Where I contribute most**
 
@@ -46,10 +46,10 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
 | 6 | [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 0 | 8 | 8 | 🟦🟦🟦🟦🟦🟦🟦🟦 |
 | 7 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 1 | 6 | 7 | 🟩🟦🟦🟦🟦🟦🟦 |
 | 8 | [maximhq/bifrost](https://github.com/maximhq/bifrost) | 3 | 3 | 6 | 🟩🟩🟩🟦🟦🟦 |
-| 9 | [braintrustdata/braintrust-sdk-javascript](https://github.com/braintrustdata/braintrust-sdk-javascript) | 0 | 5 | 5 | 🟦🟦🟦🟦🟦 |
-| 10 | [comet-ml/opik](https://github.com/comet-ml/opik) | 1 | 3 | 4 | 🟩🟦🟦🟦 |
+| 9 | [comet-ml/opik](https://github.com/comet-ml/opik) | 1 | 3 | 4 | 🟩🟦🟦🟦 |
+| 10 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 0 | 4 | 4 | 🟦🟦🟦🟦 |
 
-<sub>Auto-updated 2026-12-07 · GitHub search API · contributions to other people's repositories only (183 PRs in total including my own repos)</sub>
+<sub>Auto-updated 2026-12-08 · GitHub search API · contributions to other people's repositories only (183 PRs in total including my own repos)</sub>
 
 <!-- OSS-STATS:END -->
 
