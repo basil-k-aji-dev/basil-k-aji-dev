@@ -29,8 +29,8 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
      Edits between these markers are overwritten. -->
 
 ![Merged](https://img.shields.io/badge/Merged-82-2ea043?style=for-the-badge&logo=github&logoColor=white)
-![In review](https://img.shields.io/badge/In%20review-83-1f6feb?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-37-6e7681?style=for-the-badge&logo=github&logoColor=white)
+![In review](https://img.shields.io/badge/In%20review-86-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-38-6e7681?style=for-the-badge&logo=github&logoColor=white)
 
 **Where I contribute most**
 
@@ -49,7 +49,7 @@ I love connecting with new people — reach me via [my site](https://basil-k-aji
 | 9 | [maximhq/bifrost](https://github.com/maximhq/bifrost) | 3 | 3 | 6 | 🟩🟩🟩🟦🟦🟦 |
 | 10 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 4 | 0 | 4 | 🟩🟩🟩🟩 |
 
-<sub>Auto-updated 2026-12-08 · GitHub search API · contributions to other people's repositories only (205 PRs in total including my own repos)</sub>
+<sub>Auto-updated 2026-12-09 · GitHub search API · contributions to other people's repositories only (208 PRs in total including my own repos)</sub>
 
 <!-- OSS-STATS:END -->
 
