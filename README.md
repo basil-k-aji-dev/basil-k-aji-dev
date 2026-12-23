@@ -6,7 +6,7 @@
   </a>
 </p>
 
-🔭 **I am an AI Engineer** and a **Master's graduate specialised in AI**, with **2+ years of industry experience** building AI solutions. My specialisations are **multi-agent systems**, **LLM fine-tuning**, **RAG**, **computer vision models** applied to real business problems, and **context management in LLMs**. I build end-to-end perception and reasoning systems — segmentation and diffusion pipelines, reinforcement-learning agents, and retrieval-augmented LLM workflows — and take them from notebook experiments to code that actually runs on someone else's machine. <br/>
+🔭 **I am an AI Engineer** and a **Master's graduate specialised in AI**, with **3.7+ years of industry experience** building AI solutions. My specialisations are **multi-agent systems**, **LLM fine-tuning**, **RAG**, **computer vision models** applied to real business problems, and **context management in LLMs**. I build end-to-end perception and reasoning systems — segmentation and diffusion pipelines, reinforcement-learning agents, and retrieval-augmented LLM workflows — and take them from notebook experiments to code that actually runs on someone else's machine. <br/>
 
 Outside of my professional AI work I am a self-taught learner in **cyber security**, and I am passionate about **robotics** and currently studying it. <br/>
 
